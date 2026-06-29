@@ -1,91 +1,85 @@
-# CineVerse
+# 🎬 CineVerse
 
-CineVerse is a modern, production-ready web application for discovering, searching, comparing, and exploring Movies, TV Shows, and Web Series from around the world. Built with React 19, TypeScript, and Tailwind CSS, it offers a premium UI/UX inspired by leading platforms like Netflix and Letterboxd.
+CineVerse is a movie and TV show discovery web app that I built using **React**, **TypeScript**, and **Tailwind CSS**. The idea was to create a clean and modern platform where users can search for movies, explore TV shows, compare titles, save favorites, and even get AI-powered recommendations.
 
-## 🚀 Features
+It uses data from **TMDB**, **OMDb**, and **Google Gemini AI** to provide detailed information and personalized suggestions.
 
-- **Immersive Landing Page**: Hero banner with trending content and category-based carousels.
-- **Global Search with Instant Suggestions**: Fast, debounced search across movies, TV shows, and people.
-- **Deep Discovery**: Advanced filtering by genre, year, and popularity with a dedicated discover interface.
-- **Comprehensive Details**: Metadata, trailers, cast, reviews, and similar recommendations for every title.
-- **Enhanced Comparison Tool**: Side-by-side comparison of up to 3 titles including Ratings, Popularity, Runtime, Revenue/Seasons, Cast, and Awards.
-- **AI Recommendations**: Personalized AI assistant for tailored movie and TV show suggestions using Gemini.
-- **Full User Life-cycle Tracking**:
-  - Favorites & Watchlist
-  - Status Tracking: Watching, Plan to Watch, Completed
-  - Watch History (Auto-tracked)
-  - All data persisted via LocalStorage.
-- **Responsive Design**: Mobile-first approach with smooth animations using Framer Motion.
-- **Dark/Light Mode**: Full system and manual theme support with glassmorphism UI.
+## Features
 
-## 🛠️ Tech Stack
+* 🔍 Search movies, TV shows, and actors
+* 🎬 Browse trending and popular content
+* 📄 Detailed pages with cast, ratings, genres, runtime, revenue, and more
+* ⚖️ Compare up to 3 movies or TV shows side by side
+* 🤖 AI recommendations powered by Gemini
+* ❤️ Favorites and Watchlist
+* 📚 Watch history stored locally
+* 🌙 Dark and Light mode
+* 📱 Responsive design for desktop and mobile
 
-- **Frontend**: React 19, TypeScript, Vite, React Router 7
-- **Styling**: Tailwind CSS, Framer Motion, Lucide Icons
-- **State Management**: React Context API + Custom Hooks
-- **Data Fetching**: Axios (TMDB API & OMDb API)
-- **Quality**: ESLint, Prettier, Oxlint
-- **Verification**: Playwright
+## Tech Stack
 
-## 📂 Project Structure
+* React 19
+* TypeScript
+* Vite
+* Tailwind CSS
+* React Router
+* Axios
+* TMDB API
+* OMDb API
+* Google Gemini AI
+* Framer Motion
 
-```
-src/
-├── api/          # Axios client configurations
-├── components/   # Reusable UI & feature-specific components
-│   ├── ai/       # AI Assistant interface
-│   ├── home/     # Hero & Content sections
-│   ├── layout/   # Navbar & Footer
-│   └── ui/       # Atom components (Button, Card, etc.)
-├── context/      # Global state providers
-├── hooks/        # Custom React hooks (useAppContext, useUserContext)
-├── layouts/      # Main page layouts
-├── pages/        # Route-level page components
-├── services/     # API service layers
-├── types/        # TypeScript interfaces
-└── utils/        # Utility functions (cn, etc.)
+## Getting Started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/sanjeevgupta404/cineverse.git
+cd cineverse
 ```
 
-## 🏁 Getting Started
+Install dependencies:
 
-### Prerequisites
+```bash
+npm install
+```
 
-- Node.js (v18+)
-- npm or yarn
+Create a `.env` file:
 
-### Installation
+```env
+VITE_TMDB_API_KEY=your_tmdb_api_key
+VITE_OMDB_API_KEY=your_omdb_api_key
+VITE_GEMINI_API_KEY=your_gemini_api_key
+```
 
-1.  **Clone the repository**:
-    ```bash
-    git clone https://github.com/your-username/cineverse.git
-    cd cineverse
-    ```
+Run the development server:
 
-2.  **Install dependencies**:
-    ```bash
-    npm install
-    ```
+```bash
+npm run dev
+```
 
-3.  **Environment Variables**:
-    Create a `.env` file based on `.env.example`:
-    ```env
-    VITE_TMDB_API_KEY=your_tmdb_api_key
-    VITE_OMDB_API_KEY=your_omdb_api_key
-    VITE_GEMINI_API_KEY=your_gemini_api_key
-    ```
+Build for production:
 
-4.  **Start Development Server**:
-    ```bash
-    npm run dev
-    ```
-
-### Production Build
-
-To build the project for production:
 ```bash
 npm run build
 ```
 
-## 📄 License
+## Live Demo
 
-This project is licensed under the MIT License.
+https://cineverse-three-gamma.vercel.app/
+
+## Why I Built This
+
+I wanted to build a project that combines multiple APIs, AI integration, and a modern UI into one application. It also helped me learn API integration, state management, routing, deployment with Vercel, and working with React + TypeScript.
+
+## Future Improvements
+
+* User authentication
+* Streaming platform availability
+* Better AI chat interface
+* Trailer playback
+* More personalized recommendations
+
+---
+
+If you have any suggestions or feedback, feel free to open an issue or connect with me.
